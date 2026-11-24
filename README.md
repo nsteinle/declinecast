@@ -162,3 +162,7 @@ Cite the package with CITATION.cff; the release process is in
 [docs/DEPLOY.md](https://github.com/nsteinle/declinecast/blob/main/docs/DEPLOY.md).
 
 MIT License.
+
+## Acknowledgements
+
+The method in this package is based on work I did when I was a Postdoctoral Fellow in the Department of Physics & Astronomy at the University of Manitoba, supported by the Natural Sciences and Engineering Research Council of Canada (NSERC) through the Canada Research Chairs and Discovery Grants programs (Steinle et al., arXiv:2607.12971). The declinecast code was written after that appointment ended, from the method as described in the paper. This package was developed with an AI-assisted workflow (Claude, Anthropic). This acknowledgement does not imply endorsement by the University of Manitoba, NSERC, or any other body.
